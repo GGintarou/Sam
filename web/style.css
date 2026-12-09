@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f4eb; color: #152b25; font: 1.05rem/1.6 system-ui, sans-serif; }
+header { background: #173b31; }
+nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1rem; max-width: 62rem; margin: auto; }
+nav a { color: white; text-underline-offset: .35em; }
+nav a[aria-current] { font-weight: 750; }
+main { max-width: 62rem; margin: auto; padding: clamp(1rem, 5vw, 4rem); }
+h1 { font-size: clamp(2.4rem, 7vw, 5rem); letter-spacing: -.05em; line-height: 1.05; margin: .25em 0; }
+.eyebrow { font-weight: 750; letter-spacing: .12em; }
+button, .button, input, select { font: inherit; }
+button, .button { display: inline-block; background: #214f40; color: white; border: 0; border-radius: .4rem; padding: .55rem 1rem; cursor: pointer; }
+input:not([type=checkbox]), select { padding: .5rem; max-width: 100%; }
+:focus-visible { outline: 3px solid #c26419; outline-offset: 3px; }
+.skip { position: absolute; left: 1rem; top: -5rem; background: white; padding: .5rem; }
+.skip:focus { top: .5rem; }
+form, li { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+form { margin: 1.5rem 0; }
+ul { padding: 0; }
+ul li { background: white; padding: .8rem; margin-bottom: .5rem; border-radius: .5rem; overflow-wrap: anywhere; }
+ul li label { flex: 1 1 12rem; min-width: 0; }
+input:checked + span { text-decoration: line-through; }
+@media (max-width: 36rem) { form { align-items: stretch; flex-direction: column; } form input { display: block; width: 100%; } }
